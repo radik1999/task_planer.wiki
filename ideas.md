@@ -1,1 +1,1 @@
-Welcome to the task_planer wiki!
+implement the ability to add a new goal during task adding
